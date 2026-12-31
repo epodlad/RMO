@@ -1,0 +1,13 @@
+{
+  "initial_states": "/assets/67093edcb9c584f6a91b3a2092de12451f6b2a77c255617fa592350fe1e251e4.json",
+  "states": "/assets/1488ce0770a8fd55b2fae43af499cf35c0804f05e721c88f95fb44b334c89f9c.csv",
+  "waves": "/assets/6539ef837379462de0ba51dce4e3c2d85d7c478678e9f3e72587421fe98e77a2.csv",
+  "energy": "/assets/00984e9ab65f1a6b1dc0b29eb89785cc936e313d60b694379fcf816dba4314ac.csv",
+  "verification": "/assets/1e0468d6ec4d4d5329d550ce0366d66c1bca3dc94630407f1bc2c9d96ae446ab.json",
+  "fan": "/assets/ae600b56605cf6718a77a7192094998f30665158b354ef28584f8d2d9deeaaba.png",
+  "fan_pdf": "/assets/2eab4a8b16426567671ea4bcd8ac5794947fa71384ad46a83894f9f621e4a2f8.pdf",
+  "normal": "/assets/b378da556d1ccf0e0e21a7c2c05aeb1499a52fc23855e7f72bdfb5c81cef4ca8.png",
+  "normal_pdf": "/assets/065987208fc1b773f8fad7a84798c6361ccf90209406ea90712f346ec2fb7cb7.pdf",
+  "profiles": "/assets/ba06f71ece94cea920fd82228ff0d7513f9809f4f4279f33d9ce2db5b2d8ee8b.png",
+  "solar": "/assets/45f10a6f99d215a5764a8c222afc6125e8bb620906b9bb9a87b80a56d74e43b4.png"
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software and the original observational sources relevant to your analysis."
+type: software
+title: "Solar Front Explorer — Riemann Map Operator"
+authors:
+  - family-names: Podladchikova
+    given-names: Olena
+repository-code: https://github.com/epodlad/RMO
+url: https://rmo-solar.org/
+license: Apache-2.0
+keywords:
+  - magnetohydrodynamics
+  - solar corona
+  - Riemann problem
+  - inverse problems
+  - scientific reproducibility
