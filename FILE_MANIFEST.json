@@ -2236,8 +2236,8 @@
     },
     {
       "path": "public/index.html",
-      "bytes": 2922464,
-      "sha256": "940193441e0c114795f4b76785fb9778016a0962da4568d1253c56486239dcae"
+      "bytes": 2922472,
+      "sha256": "8207f69c9bfad2a96eed418a201638a743790da9e6f43fe02ddea80c868f307f"
     },
     {
       "path": "render.yaml",
