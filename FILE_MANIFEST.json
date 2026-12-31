@@ -62,7 +62,7 @@
     {
       "path": "docs/QUICKLOOK_GUIDE_PROVENANCE.json",
       "bytes": 1248,
-      "sha256": "2438ddc7a0090a06b00eacb7f61c4b99b1a7a17c70c446455de359d7da993ff7"
+      "sha256": "4ada3cf1e3d573150ae22c638770b08d8de17fcf8ad5493f90880402a4aeb18e"
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
@@ -530,6 +530,11 @@
       "sha256": "1171dc03141d57fa3a9344710f8076e855709ce3033692665b083affd18fa5c6"
     },
     {
+      "path": "public/assets/12534840faa10bd3cd9b53fef64283b79212c438b08373a1f1fdf7cfde007073.pdf",
+      "bytes": 28831,
+      "sha256": "12534840faa10bd3cd9b53fef64283b79212c438b08373a1f1fdf7cfde007073"
+    },
+    {
       "path": "public/assets/12782d55ff21fa8c9027edb5c8fcdd57cbbb5ec2b9738717c04333331bc9ac72.png",
       "bytes": 156118,
       "sha256": "12782d55ff21fa8c9027edb5c8fcdd57cbbb5ec2b9738717c04333331bc9ac72"
@@ -673,11 +678,6 @@
       "path": "public/assets/26f1959ec8f9dac1b7c49fc122816b7f81b1b5d2a4c10c499941047f9abaae09.svg",
       "bytes": 45409,
       "sha256": "26f1959ec8f9dac1b7c49fc122816b7f81b1b5d2a4c10c499941047f9abaae09"
-    },
-    {
-      "path": "public/assets/27437384511d0d9e0279e59de35cce10ef034f4ed07e53d9b6ae7310ae36cca1.pdf",
-      "bytes": 10599,
-      "sha256": "27437384511d0d9e0279e59de35cce10ef034f4ed07e53d9b6ae7310ae36cca1"
     },
     {
       "path": "public/assets/27c11564687290b2bd973042e9d0cb2e655bfd734c0fea722ab83e785e67a64f.pdf",
@@ -1295,11 +1295,6 @@
       "sha256": "7c20788f5a3fb9d2507d49433824165e77e8307abb5c6e9526bedd28f8dee4f1"
     },
     {
-      "path": "public/assets/7c2900c581fbe10072845bd425042db1a01573b090c1cb5a6196a2555455804c.pdf",
-      "bytes": 28850,
-      "sha256": "7c2900c581fbe10072845bd425042db1a01573b090c1cb5a6196a2555455804c"
-    },
-    {
       "path": "public/assets/7c6a07efa1fccbe107efffaa230cec20421fa7722afd4e416dbb27dc3e3f6dda.txt",
       "bytes": 4999956,
       "sha256": "7c6a07efa1fccbe107efffaa230cec20421fa7722afd4e416dbb27dc3e3f6dda"
@@ -1413,6 +1408,11 @@
       "path": "public/assets/893e0103e2a587c058ef04242e42f047eb6162e3110785441b1b67095e3d1e28.png",
       "bytes": 391729,
       "sha256": "893e0103e2a587c058ef04242e42f047eb6162e3110785441b1b67095e3d1e28"
+    },
+    {
+      "path": "public/assets/8954b6f841eee4bd2c1b7843c57b4906aec15b4dafd11515887d77ce76976b96.pdf",
+      "bytes": 10580,
+      "sha256": "8954b6f841eee4bd2c1b7843c57b4906aec15b4dafd11515887d77ce76976b96"
     },
     {
       "path": "public/assets/8a44f45c000cd6266ebf6b1632c6b7eb59fd065f9daee9f8d23b89b45c305b16.png",
@@ -2237,7 +2237,7 @@
     {
       "path": "public/index.html",
       "bytes": 2919504,
-      "sha256": "30a1d7c1621ce5d4b11f33e20b1b24e06120dc1991168c8094d9180ea816eec4"
+      "sha256": "a766402b6ad7c917c619237997fe2a85fc7fabfdff303544cd536f768ef1f575"
     },
     {
       "path": "render.yaml",
