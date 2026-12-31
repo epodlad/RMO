@@ -1,6 +1,6 @@
 # Solar Front Explorer — Riemann Map Operator
 
-<img src="public/assets/57da59c8b89e38ae5111c7377458e361a5667183704075b7263fad752776d796.png" width="698" alt="RMO logo: a solar illustration and a folding fan">
+<img src="public/assets/59a9c9c98fc149d1487a85c91879768911ce020a6f4553d05ab98785213ba1c4.png" width="330" alt="RMO logo: a solar illustration and a folding fan">
 
 **[Open Solar Front Explorer](https://rmo-solar.org/)**
 

@@ -32,7 +32,7 @@
     {
       "path": "README.md",
       "bytes": 7157,
-      "sha256": "6635417751079aa7ebadc7d30e047dc76a138d496501a051501849a76781bdf2"
+      "sha256": "e2f190eca92863fb06ab102533ba10599b966abc567e0f15a52a06741ae9bc36"
     },
     {
       "path": "RMO/RMO_benchmark_manifest_v1_1.yaml",
@@ -1020,11 +1020,6 @@
       "sha256": "5712f8c42fe84de3d4544f20ff1faa2aafd2fc28bfdcefb2d31e8cfdc5006998"
     },
     {
-      "path": "public/assets/57da59c8b89e38ae5111c7377458e361a5667183704075b7263fad752776d796.png",
-      "bytes": 150954,
-      "sha256": "57da59c8b89e38ae5111c7377458e361a5667183704075b7263fad752776d796"
-    },
-    {
       "path": "public/assets/57dd64334656eb5003d75840aaca24a7d2a729aee44301ed226787d49d71d432.png",
       "bytes": 224421,
       "sha256": "57dd64334656eb5003d75840aaca24a7d2a729aee44301ed226787d49d71d432"
@@ -1048,6 +1043,11 @@
       "path": "public/assets/59274bc784cc7ab93e624e13a893b267b1bc6f1504ea8fe459e5bd14e8e049ad.pdf",
       "bytes": 23153,
       "sha256": "59274bc784cc7ab93e624e13a893b267b1bc6f1504ea8fe459e5bd14e8e049ad"
+    },
+    {
+      "path": "public/assets/59a9c9c98fc149d1487a85c91879768911ce020a6f4553d05ab98785213ba1c4.png",
+      "bytes": 137586,
+      "sha256": "59a9c9c98fc149d1487a85c91879768911ce020a6f4553d05ab98785213ba1c4"
     },
     {
       "path": "public/assets/5a59f22d836a2bcc39fce38124b0733cddd61c4e4d02581c3bd61e0c31cf6069.png",
@@ -2236,8 +2236,8 @@
     },
     {
       "path": "public/index.html",
-      "bytes": 2922506,
-      "sha256": "b23eb105d847bf203b1715484bd5eaf235d4809057e5dfaae8db4b5cdfbef65d"
+      "bytes": 2921877,
+      "sha256": "a3590c9feae8e5c04d39fdb5950a84036ff37662c3ae067907a00a377140fc3f"
     },
     {
       "path": "render.yaml",
