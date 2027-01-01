@@ -1,4 +1,4 @@
-/* RMO-67: literature constraints and explicit assumed beta. No solver calls. */
+/* literature constraints and explicit assumed beta. No solver calls. */
 (function (root) {
   'use strict';
   const SCHEMA = 'rmo-literature-draft-0.1.0';
@@ -94,12 +94,12 @@
   function record(card,d) {
     const r=validate(card,d);
     if (r.errors.length) throw Error(r.errors.join(' '));
-    return {schema_version:SCHEMA, kind:'literature_constraints_with_optional_assumptions', checkpoint:'RMO-67', event_id:card.id, draft:copy(d), source_snapshot:copy(card), review:r, result_in_one_sentence:sentence(card,d,r), contributor:{display_name:d.nickname.trim() || null, display_as:d.nickname.trim() || 'Anonymous'}, calculation:{status:'NOT_RUN', beta_arithmetic_only:r.beta.status==='ASSUMED_SCENARIO', rmo_result:null}, publication:{status:'NOT_PUBLISHED', submitted:false}};
+    return {schema_version:SCHEMA, kind:'literature_constraints_with_optional_assumptions', event_id:card.id, draft:copy(d), source_snapshot:copy(card), review:r, result_in_one_sentence:sentence(card,d,r), contributor:{display_name:d.nickname.trim() || null, display_as:d.nickname.trim() || 'Anonymous'}, calculation:{status:'NOT_RUN', beta_arithmetic_only:r.beta.status==='ASSUMED_SCENARIO', rmo_result:null}, publication:{status:'NOT_PUBLISHED', submitted:false}};
   }
   function restore(text,cards) {
-    if (typeof text!=='string' || text.length>250000) throw Error('Use a saved RMO-67 JSON record below 250 kB.');
+    if (typeof text!=='string' || text.length>250000) throw Error('Use a saved JSON record below 250 kB.');
     const obj=JSON.parse(text);
-    if (obj.schema_version!==SCHEMA || obj.kind!=='literature_constraints_with_optional_assumptions') throw Error('This is not an RMO-67 literature draft. Synthetic requests and solver results use their own controls.');
+    if (obj.schema_version!==SCHEMA || obj.kind!=='literature_constraints_with_optional_assumptions') throw Error('This is not a saved literature draft. Synthetic requests and solver results use their own controls.');
     const card=cards.find(c=>c.id===obj.event_id);
     if (!card) throw Error('The source example is not present in this version.');
     if (JSON.stringify(obj.source_snapshot)!==JSON.stringify(card)) throw Error('The source snapshot differs from the preserved catalogue. It cannot be imported as this source.');

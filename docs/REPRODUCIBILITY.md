@@ -1,6 +1,6 @@
 # Scientific reproduction
 
-The application retains the R139 scientific state. The web transport and packaging do not change the MHD equations, numerical tolerances or saved observational classifications. The interface preserves the distinction between model consistency, bounded search results and observational identification.
+Use these examples to check the installation. A model can agree with the data even when the observations do not uniquely identify the wave. Each search applies only within the stated bounds.
 
 ## Verified application cases
 
