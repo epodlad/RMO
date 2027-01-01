@@ -11,7 +11,7 @@
   if(['EXACT_LOCAL_CLASS','SUPPORTED_LOCAL_CLASS'].includes(out.status)&&Object.hasOwn(exact,out.family))return exact[out.family];
   if(out.status==='CONDITIONAL_ROBUST_CLASS'&&['fast_shock','slow_shock'].includes(out.family)){
    const name=out.family==='fast_shock'?'Fast shock':'Slow shock';
-   return ['RMO79-fixed-perpendicular-bounds','RMO81-conservation-coupled-perpendicular'].includes(out.integration)
+   return ['fixed-perpendicular-bounds','conservation-coupled-perpendicular'].includes(out.integration)
     ? name+': the type stays supported with these errors if the geometry is exactly perpendicular.'
     : name+': the type stays supported within these error ranges and the stated model assumptions.';
   }

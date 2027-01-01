@@ -14,7 +14,7 @@
       $('r74-'+(!v[3]?'expected':'actual')).focus();return false;
     }
     const labels=['Area','Event or example','Steps','Expected behaviour','What happened','Browser / operating system','Name or nickname'];
-    const content='Solar Front Explorer problem report\nInterface 0.4.6 · RMO-74\n\n'+labels.map((s,i)=>s+':\n'+(v[i]||'Not supplied')).join('\n\n')+'\n';
+    const content='Solar Front Explorer problem report\nInterface 0.4.6 · observer report\n\n'+labels.map((s,i)=>s+':\n'+(v[i]||'Not supplied')).join('\n\n')+'\n';
     prepared={values:JSON.stringify(v),text:content};
     $('r74-report-preview').textContent=content;$('r74-report-preview').hidden=false;
     $('r74-save').disabled=false;$('r74-report-status').textContent='Report ready to save. Nothing has been sent.';

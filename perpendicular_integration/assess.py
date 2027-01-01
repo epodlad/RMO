@@ -1,4 +1,4 @@
-"""RMO78 exact-perpendicular dispatch; the RMO75 assessor stays unchanged."""
+"""perpendicular classification exact-perpendicular dispatch; the local bounds assessor stays unchanged."""
 
 from uncertainty_diagnosis.assess import (
     assess as previous_assess,
@@ -25,7 +25,7 @@ def assess(env):
         "status": "NOT_ASSESSED",
         "family": None,
         "scope": "Single planar ideal-MHD discontinuity; exact perpendicular extension",
-        "integration": "RMO78-exact-perpendicular",
+        "integration": "exact-perpendicular",
         "global_uniqueness": False,
         "probability": None,
         "full_riemann_solve": False,
@@ -42,7 +42,7 @@ def assess(env):
         out.update(status=status, result_sentence=sentence, next_action=next_action)
         return out
 
-    # Same declared outer contract as RMO75, without invoking its interval speed
+    # Same declared outer contract as local bounds, without invoking its interval speed
     # calculator at a degenerate zero field component. The scalar diagnostic
     # owns all physical-state validation and never receives an expected label.
     allowed = {

@@ -48,7 +48,7 @@ class State:
         self.sessions = {}
         self.busy = False
         self.page = (PUBLIC / "index.html").read_text()
-        # The exact file allowlist is frozen at startup. No user output is in this tree.
+        # The exact file allowlist is fixed at startup. No user output is in this tree.
         self.assets = {
             p.name: p
             for p in (PUBLIC / "assets").iterdir()

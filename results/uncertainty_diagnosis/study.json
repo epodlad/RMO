@@ -1,5 +1,5 @@
 {
-  "checkpoint": "RMO-75",
+  "analysis_id": "local_bounds",
   "status": "PASS",
   "tests": [
     {

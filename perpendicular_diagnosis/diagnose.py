@@ -1,4 +1,4 @@
-"""Additive RMO77 exact perpendicular class; original diagnostic is unchanged.
+"""Additive perpendicular diagnostic exact perpendicular class; original diagnostic is unchanged.
 
 No solver, reference input, case-name dispatch or expected label is imported.
 This module is intentionally separate from the existing service and Solar Front Explorer.

@@ -1,4 +1,4 @@
-"""RMO81: a sufficient entropy bound on the conservation-compatible subset.
+"""conservation bounds: a sufficient entropy bound on the conservation-compatible subset.
 
 No fitting or input modification. The previous assessor retains all other gates.
 """
@@ -54,7 +54,7 @@ def joint_entropy(states, upstream, downstream, gamma):
 def assess(env):
     out = previous_assess(env)
     if (
-        out.get("integration") != "RMO79-fixed-perpendicular-bounds"
+        out.get("integration") != "fixed-perpendicular-bounds"
         or out["status"] != "NOT_CERTIFIED"
         or out.get("unresolved_checks") != ["entropy increase"]
     ):
@@ -77,14 +77,14 @@ def assess(env):
     result = deepcopy(out)
     result["joint_entropy_check"] = joint
     result["previous_test"] = {
-        "checkpoint": "RMO79",
+        "analysis_id": "perpendicular_bounds",
         "status": out["status"],
         "entropy_margin": deepcopy(out["margins"]["fast_shock"]["entropy increase"]),
     }
     if not joint["strictly_positive"]:
         return result
     result.update(
-        integration="RMO81-conservation-coupled-perpendicular",
+        integration="conservation-coupled-perpendicular",
         status="CONDITIONAL_ROBUST_CLASS",
         family="fast_shock",
         sufficient_inequalities=["fast_shock"],

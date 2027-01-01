@@ -28,13 +28,13 @@ def make_pdf(req, out):
     c.drawString(42, 792, "RMO | local MHD diagnosis")
     version = (
         "conservation-coupled"
-        if out.get("integration") == "RMO81-conservation-coupled-perpendicular"
+        if out.get("integration") == "conservation-coupled-perpendicular"
         else (
             "bounded perpendicular"
-            if out.get("integration") == "RMO79-fixed-perpendicular-bounds"
+            if out.get("integration") == "fixed-perpendicular-bounds"
             else (
                 "exact perpendicular"
-                if out.get("integration") == "RMO78-exact-perpendicular"
+                if out.get("integration") == "exact-perpendicular"
                 else "local test"
             )
         )
@@ -54,8 +54,8 @@ def make_pdf(req, out):
     para(out["status"])
     para(out["result_sentence"])
     if out.get("integration") in [
-        "RMO79-fixed-perpendicular-bounds",
-        "RMO81-conservation-coupled-perpendicular",
+        "fixed-perpendicular-bounds",
+        "conservation-coupled-perpendicular",
     ]:
         para(
             "Fixed model constraint: B_n = 0 with zero width. The field lies along the front surface. Other values retain their supplied bounds; this is not an uncertain-angle test.",

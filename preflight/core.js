@@ -167,7 +167,7 @@
           if(typeof reason!=="string"||!reason.trim()) add(f.path,"MISSING_REASON_REQUIRED","Blank/unknown value needs a reason. It is not assumed to be zero.");
         } else if(f.key==="rho"||f.key==="p") {
           if(value<=0) add(f.path,"INVALID_STATE","Density and thermal pressure must be positive; no floor is applied.");
-          else if(value<=1e-12) add(f.path,"OUTSIDE_NUMERIC_DOMAIN","Positive value is at/below the frozen 1e-12 numeric limit; it is not clipped.");
+          else if(value<=1e-12) add(f.path,"OUTSIDE_NUMERIC_DOMAIN","Positive value is at/below the fixed 1e-12 numeric limit; it is not clipped.");
         } else if(f.key==="gamma"&&value<=1) add(f.path,"INVALID_STATE","Gamma must exceed one.");
       }
       for(const [path,reason] of Object.entries(request.missing_reasons)) {

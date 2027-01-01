@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:rmo:quicklook:synthetic-request:draft:0.1.0",
   "title": "RMO synthetic preflight request — specification only",
-  "description": "Draft request shape, not the frozen physical-result schema. Semantic validation and execution are not implemented by this file.",
+  "description": "Draft request shape, not the fixed physical-result schema. Semantic validation and execution are not implemented by this file.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "request_id", "purpose", "execution_mode", "physics", "normalization", "geometry", "shared_Bn", "initial_states", "policies", "uncertainty", "missing_reasons"],

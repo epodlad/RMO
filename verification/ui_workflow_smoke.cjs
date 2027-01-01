@@ -1,7 +1,7 @@
 /* DOM integration checks for the shipped page, with an isolated real Python API.
    Not a rendering test: focus/scroll calls are recorded; no browser is controlled.
-   npm install --prefix /tmp/rmo-ui-tests jsdom@26.1.0
-   NODE_PATH=/tmp/rmo-ui-tests/node_modules RMO_PYTHON=python3 node verification/ui_workflow_smoke.cjs
+   npm install --prefix "$HOME/.cache/rmo-ui-tests" jsdom@26.1.0
+   NODE_PATH="$HOME/.cache/rmo-ui-tests"/node_modules RMO_PYTHON=python3 node verification/ui_workflow_smoke.cjs
 */
 'use strict';
 const {JSDOM,VirtualConsole}=require('jsdom');

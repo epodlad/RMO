@@ -1,4 +1,4 @@
-"""Independent Python validation of the frozen preflight request. No solver imports."""
+"""Independent Python validation of the fixed preflight request. No solver imports."""
 
 from copy import deepcopy
 from decimal import Decimal
@@ -287,7 +287,7 @@ def primitives(s):
 
 
 def manifest():
-    import yaml  # already available; frozen local input, never a remote schema
+    import yaml  # already available; fixed local input, never a remote schema
 
     return yaml.safe_load((ROOT / "RMO/RMO_benchmark_manifest_v1_1.yaml").read_text())
 
@@ -332,7 +332,7 @@ def eligibility(r):
         if r["physics"]["gamma"] == f["physics"]["gamma"] and all(
             primitives(a) == primitives(b) for a, b in zip((l, q), mapped(f))
         ):
-            return profile, "Exact frozen fixture " + identifier
+            return profile, "Exact fixed fixture " + identifier
     return (
         "OTHER",
         "This first route does not solve arbitrary MHD pairs or Brio-Wu; no saved fallback",

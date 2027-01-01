@@ -63,7 +63,7 @@
     ],
     "decoded_saved_images": 200,
     "source_frames": 51,
-    "scientific_state": "R139",
+    "scientific_state": "e09_spectroscopy",
     "new_scientific_computations": false,
     "native_browser_acceptance": "PASS for restored SUVI images and inline MP4; scope recorded below."
   },

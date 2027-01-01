@@ -1,4 +1,4 @@
-"""RMO79: sufficient bounds for fixed B_n=0, with a checked nominal anchor.
+"""perpendicular bounds: sufficient bounds for fixed B_n=0, with a checked nominal anchor.
 
 Protocol and limits are in protocol.md. No fitting, lookup or answer-label input.
 """
@@ -45,7 +45,7 @@ def assess(env):
     if w["left.B.0"] != 0 or w["right.B.0"] != 0:
         return out
     out.update(
-        integration="RMO79-fixed-perpendicular-bounds",
+        integration="fixed-perpendicular-bounds",
         scope="Single planar ideal-MHD discontinuity; B_n fixed exactly to zero",
         uncertainty_evaluated=False,
         assumptions=[

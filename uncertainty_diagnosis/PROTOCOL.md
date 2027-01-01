@@ -1,6 +1,6 @@
-# RMO-75: bounded local diagnosis protocol
+# Bounded local diagnosis protocol
 
-Frozen before executing the study. User authorization: continue the uncertainty
+Fixed before executing the study. User authorization: continue the uncertainty
 checks and connect the checked diagnosis to Solar Front Explorer. Earlier results are retained.
 
 ## Question and claim
@@ -35,7 +35,7 @@ does not certify these equalities; retain their checked nominal diagnosis and ma
 finite-error classification not certified. Missing input stays unknown. Do not use
 zero or an assumed coronal average to fill a missing observable.
 
-## Frozen design
+## Fixed design
 
 Use anonymous development inputs A17, A42, A63, A88 without passing their expected
 labels. Reuse their separate historical reference only for scoring. Test half-width
