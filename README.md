@@ -64,7 +64,7 @@ Open [http://127.0.0.1:8765](http://127.0.0.1:8765) in a browser. README.md give
 
 Brightness and image-pattern speed alone do not determine the MHD wave type or the plasma velocity. Results depend on the supplied states, uncertainties, assumptions, implemented models and search limits. A literature-input review is not an observational mode identification.
 
-[E05 spectroscopy](https://doi.org/10.5281/zenodo.25810241) provides the processed Hinode/EIS spectra and code for the central Doppler shift and effective density. [Solar Front Identification](https://doi.org/10.5281/zenodo.25810483) provides the E05 and E11 calculations, wave systems, comparisons and movies.
+[E05 spectroscopy](https://doi.org/10.5281/zenodo.25810241) provides the processed Hinode/EIS spectra and code for the central Doppler shift and effective density. [Solar Front Identification](https://doi.org/10.5281/zenodo.25877555) provides the E05 and E11 calculations, wave systems, comparisons and movies.
 
 ## Feedback
 

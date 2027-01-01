@@ -8,6 +8,6 @@ Use these examples to check the installation. A model can agree with the data ev
 
 ## Event calculations
 
-[E05 spectroscopy](https://doi.org/10.5281/zenodo.25810241) provides the processed Hinode/EIS spectra and code for the central Doppler shift and effective density. [Solar Front Identification](https://doi.org/10.5281/zenodo.25810483) provides the E05 and E11 calculations, wave systems, comparisons and movies.
+[E05 spectroscopy](https://doi.org/10.5281/zenodo.25810241) provides the processed Hinode/EIS spectra and code for the central Doppler shift and effective density. [Solar Front Identification](https://doi.org/10.5281/zenodo.25877555) provides the E05 and E11 calculations, wave systems, comparisons and movies.
 
 Run `python reproduce.py` in the spectroscopy archive and `python run.py all` in the front identification package after installing their respective dependencies. These archives reproduce the specified diagnostics only. Other event records on the website are saved examples.

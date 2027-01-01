@@ -16,7 +16,7 @@
     {
       "path": ".zenodo.json",
       "bytes": 823,
-      "sha256": "9f294fe6091f3c8db1033098ff01c13bebe1187c9e96e2de5074bfb079376043"
+      "sha256": "9469e9dad129967c39460a28d9e19ad285d5e85a2c839497b0cce98814768142"
     },
     {
       "path": "CITATION.cff",
@@ -31,7 +31,7 @@
     {
       "path": "README.md",
       "bytes": 7157,
-      "sha256": "e2f190eca92863fb06ab102533ba10599b966abc567e0f15a52a06741ae9bc36"
+      "sha256": "0fde8813336f251919cb12db00f86a4b2774cd6091d1323230a0bd3da7a79bd4"
     },
     {
       "path": "RMO/RMO_benchmark_manifest_v1_1.yaml",
@@ -66,7 +66,7 @@
     {
       "path": "docs/REPRODUCIBILITY.md",
       "bytes": 1325,
-      "sha256": "2071b91e5ba8389e1fee13b62ed706b4e4c6d499a9377fdcbe76f6bf9db17aa7"
+      "sha256": "abc41be17f9b3f811af9b291079c00c56a1c42f452a8e195e85953acd4aac640"
     },
     {
       "path": "docs/SOLAR_FRONT_TERMINOLOGY.md",
@@ -2236,7 +2236,7 @@
     {
       "path": "public/index.html",
       "bytes": 2922312,
-      "sha256": "9298c0bea966ff487c653717e5a8a7cf0e97996391b432cd339610d6133a07b3"
+      "sha256": "610c348be6ec74e5b681411eddf4156acb30aebb0782c5034a7b19e979fdf38f"
     },
     {
       "path": "render.yaml",

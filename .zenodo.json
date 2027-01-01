@@ -1,7 +1,7 @@
 {
   "title": "Solar Front Explorer — Riemann Map Operator",
   "upload_type": "software",
-  "description": "Solar Front Explorer tests which ideal MHD connections are compatible with supplied plasma states and assumptions. It includes observational constraints, model examples and numerical checks. E05 spectroscopy: https://doi.org/10.5281/zenodo.25810241. Front calculations: https://doi.org/10.5281/zenodo.25810483.",
+  "description": "Solar Front Explorer tests which ideal MHD connections are compatible with supplied plasma states and assumptions. It includes observational constraints, model examples and numerical checks. E05 spectroscopy: https://doi.org/10.5281/zenodo.25810241. Front calculations: https://doi.org/10.5281/zenodo.25877555.",
   "creators": [
     {
       "name": "Podladchikova, Olena"
