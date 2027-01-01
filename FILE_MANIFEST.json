@@ -1129,6 +1129,11 @@
       "sha256": "67697f867450d3e02dbe6d665b6740feab0b5a9d1db683194fcc162dc922cb82"
     },
     {
+      "path": "public/assets/68b1366204131e6e906280860f534a1b6cf81313c03596a74d3df2f2ab3ebf10.md",
+      "bytes": 8858,
+      "sha256": "68b1366204131e6e906280860f534a1b6cf81313c03596a74d3df2f2ab3ebf10"
+    },
+    {
       "path": "public/assets/697bd3904dc1b5ee55f8b7ae66ecba0e820745f2854d7f52e82cb1ac4a72be7b.png",
       "bytes": 94451,
       "sha256": "697bd3904dc1b5ee55f8b7ae66ecba0e820745f2854d7f52e82cb1ac4a72be7b"
@@ -2194,11 +2199,6 @@
       "sha256": "f9ea817b9434447b195efd128ce0c872425eef07bfe922e34eb9a5862df60d6f"
     },
     {
-      "path": "public/assets/faff771cafddca80749367a36076772b27c73bf9b11dd88aa64be63bb5206d03.md",
-      "bytes": 8483,
-      "sha256": "faff771cafddca80749367a36076772b27c73bf9b11dd88aa64be63bb5206d03"
-    },
-    {
       "path": "public/assets/fb7ed1ef4d27a6df06c9cd5bcfbfc820f7e8d73414080a47d7e82b487b7b2dfd.png",
       "bytes": 164339,
       "sha256": "fb7ed1ef4d27a6df06c9cd5bcfbfc820f7e8d73414080a47d7e82b487b7b2dfd"
@@ -2236,7 +2236,7 @@
     {
       "path": "public/index.html",
       "bytes": 2922312,
-      "sha256": "610c348be6ec74e5b681411eddf4156acb30aebb0782c5034a7b19e979fdf38f"
+      "sha256": "133e4c935d44409ef1e61c505d44e2180fab7e623b55dbad06a2983523e96ff0"
     },
     {
       "path": "render.yaml",
