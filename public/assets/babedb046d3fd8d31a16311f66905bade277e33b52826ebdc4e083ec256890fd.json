@@ -96,7 +96,7 @@
   "CDS_front_crossing_pixel_times": null,
   "EIT_event_cadence_s": null,
   "source_cautions": [
-    "Section 2 mentions 15:39 UT, but section 3.2 explicitly identifies the first exposure as 15:31-15:39. Preserve both source statements; use the explicit passage account for this audit.",
+    "Section 2 mentions 15:39 UT, but section 3.2 explicitly identifies the first exposure as 15:31-15:39. This analysis uses the exposure interval given in section 3.2.",
     "The last Fig.8 rounded interval spans seven minutes although the observing mode states 480 s. Do not invent exact endpoints or repair the source.",
     "Fig.2 semicircles trace the compression/dimming boundary, not the separated outer wave ridge.",
     "The expanded Fig.2 frame list gives 62-115 s. The inherited 72-114 s statement referred to the smaller retained subset and is not edited."
